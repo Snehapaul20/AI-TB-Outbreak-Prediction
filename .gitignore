@@ -1,0 +1,14 @@
+__pycache__/
+data/raw/
+data/preprocessed/
+data/external/
+
+*.csv
+*.xlsx
+*.xls
+
+models/archive/
+models/*
+
+!models/tb_lstm_v5.keras
+!models/xgb_anomaly_detector.joblib
